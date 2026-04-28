@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!-- Metadonnées pour le référencement -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hendy Travel</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./images/logo.png">
+
+    <!-- Lien vers le fichier CSS -->
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<!-- Corps de la page -->
+
+<body>
+    <!-- En-tête de la page -->
+    <header>
+        <nav>
+            <div class="logo-container"> <img src="./images/logo.png" alt="Logo de Hendy Travel" class="logo">
+            </div>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span></span>
+            </label>
+            <ul>
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#offres">Offres</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Corps de la page -->
+    <main>
+        <!-- Hero section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Bienvenue chez Hendy Travel</h1>
+                <p>Découvrez les meilleurs endroits pour vos vacances de rêve !</p>
+                <div class="hero-cta-block">
+                    <a href="#destinations" class="btn cta1">Réservez maintenant</a>
+                    <a href="#offres" class="btn cta2">En savoir plus</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Destinations -->
+        <section id="destinations" class="destinations">
+            <div class="container">
+                <h2>Nos Destinations Populaires</h2>
+                <div class="destinations-grid">
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="./images/france.jpg" alt="France" />
+                            <div class="overlay"></div>
+                        </div>
+                        <div class="destination-info">
+                            <h3>France</h3>
+                            <p>Découvrez la Tour Eiffel, les châteaux de la Loire et la cuisine française raffinée.</p>
+                            <span class="price">À partir de 393 576 FCFA</span>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="./images/usa.jpg" alt="USA" />
+                            <div class="overlay"></div>
+                        </div>
+                        <div class="destination-info">
+                            <h3>USA</h3>
+                            <p>Explorez New York, les parcs nationaux et l'esprit américain dynamique.</p>
+                            <span class="price">À partir de 590 364 FCFA</span>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="./images/chine.jpg" alt="Chine" />
+                            <div class="overlay"></div>
+                        </div>
+                        <div class="destination-info">
+                            <h3>Chine</h3>
+                            <p>Plongez dans 5000 ans d'histoire avec la Grande Muraille et Shanghai moderne.</p>
+                            <span class="price">À partir de 721 556 FCFA</span>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="./images/italie.jpg" alt="Italie" />
+                            <div class="overlay"></div>
+                        </div>
+                        <div class="destination-info">
+                            <h3>Italie</h3>
+                            <p>Dégustez les pâtes, visitez Rome et découvrez l'art de la Renaissance.</p>
+                            <span class="price">À partir de 459 172 FCFA</span>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="./images/zanzibar.jpg" alt="Zanzibar" />
+                            <div class="overlay"></div>
+                        </div>
+                        <div class="destination-info">
+                            <h3>Zanzibar</h3>
+                            <p>Paradis tropical avec plages de sable blanc, eaux turquoise et culture swahilie.</p>
+                            <span class="price">À partir de 787 152 FCFA</span>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="./images/jerusalem.jpg" alt="ISRAEL" />
+                            <div class="overlay"></div>
+                        </div>
+                        <div class="destination-info">
+                            <h3>ISRAEL</h3>
+                            <p>Découvrez Jérusalem, Tel-Aviv et les sites historiques et spirituels de la Terre Sainte.
+                            </p>
+                            <span class="price">À partir de 590 364 FCFA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Offres Spéciales -->
+        <section id="offres" class="offres">
+            <div class="container">
+                <h2>Offres Spéciales</h2>
+                <div class="offres-grid">
+                    <div class="offre-card">
+                        <div class="offre-badge">-20%</div>
+                        <h3>Été Tropics</h3>
+                        <p>Voyage pour 2 personnes aux Caraïbes avec vol et hôtel inclus.</p>
+                        <ul>
+                            <li>✓ Vol aller-retour</li>
+                            <li>✓ Hôtel 4 étoiles</li>
+                            <li>✓ Petit-déjeuner inclus</li>
+                        </ul>
+                        <div class="offre-price">
+                            <span class="original-price">1 311 920 FCFA</span>
+                            <span class="new-price">1 049 536 FCFA</span>
+                        </div>
+                        <a href="#" class="btn">Réserver</a>
+                    </div>
+                    <div class="offre-card">
+                        <div class="offre-badge">-15%</div>
+                        <h3>City Break Europe</h3>
+                        <p>Découvrez 3 capitales européennes en une semaine inoubliable.</p>
+                        <ul>
+                            <li>✓ Transports entre villes</li>
+                            <li>✓ Hôtels centre-ville</li>
+                            <li>✓ Visites guidées</li>
+                        </ul>
+                        <div class="offre-price">
+                            <span class="original-price">983 940 FCFA</span>
+                            <span class="new-price">836 349 FCFA</span>
+                        </div>
+                        <a href="#" class="btn">Réserver</a>
+                    </div>
+                    <div class="offre-card">
+                        <div class="offre-badge">-30%</div>
+                        <h3>Séjour Famille</h3>
+                        <p>Vacances en famille avec activités pour enfants et adultes.</p>
+                        <ul>
+                            <li>✓ Club enfants gratuit</li>
+                            <li>✓ All-inclusive</li>
+                            <li>✓ Sports nautiques</li>
+                        </ul>
+                        <div class="offre-price">
+                            <span class="original-price">1 967 880 FCFA</span>
+                            <span class="new-price">1 377 516 FCFA</span>
+                        </div>
+                        <a href="#" class="btn">Réserver</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Témoignages -->
+        <section class="testimonials">
+            <div class="container">
+                <h2>Ce Que Disent Nos Clients</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p>"Un voyage incroyable aux Maldives ! L'organisation était parfaite et les paysages à couper
+                            le souffle."</p>
+                        <div class="client-info">
+                            <strong>Sabrina Mbengon</strong>
+                            <span>Voyage à Zanzibar</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p>"Service exceptionnel et rapport qualité-prix imbattable. Je recommande vivement Hendy Travel
+                            !"</p>
+                        <div class="client-info">
+                            <strong>Pierre Atangana</strong>
+                            <span>Circuit Europe</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p>"Nos enfants ont adoré le club et nous avons pu nous détendre. Vacances parfaites en famille
+                            !"</p>
+                        <div class="client-info">
+                            <strong>Sophie Kengamen</strong>
+                            <span>Séjour Famille</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section class="contact">
+            <div class="container">
+                <h2>Contactez-Nous</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Informations de Contact</h3>
+                        <p><strong>📍 Adresse:</strong> Mobile Omnisports, Yaoundé</p>
+                        <p><strong>📞 Téléphone:</strong> +237 6 57 03 67 51</p>
+                        <p><strong>📧 Email:</strong> contact@hendytravel.com</p>
+                        <p><strong>🕐 Horaires:</strong> Lundi-Vendredi 9h-19h, Samedi 10h-16h</p>
+                    </div>
+                    <div class="contact-form">
+                        <h3>Envoyez-nous un message</h3>
+                        <form>
+                            <input type="text" placeholder="Votre nom" required>
+                            <input type="email" placeholder="Votre email" required>
+                            <textarea placeholder="Votre message" rows="5" required></textarea>
+                            <button type="submit" class="btn">Envoyer</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo-container"> <img src="./images/logo.png" alt="Logo de Hendy Travel" class="logo">
+                    </div>
+                    <h3>Hendy Travel</h3>
+                    <p>Votre agence de confiance pour des voyages inoubliables depuis 2010.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#offres">Offres Spéciales</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li>Vols</li>
+                        <li>Hôtels</li>
+                        <li>Circuits</li>
+                        <li>Assurance Voyage</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hendy Travel. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
